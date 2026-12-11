@@ -52,6 +52,9 @@ export default async function Home() {
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-ink/80">
             Rangkaian bunga segar dan buket custom untuk setiap momen spesial.
           </p>
+          <p className="mt-3 text-sm font-semibold text-bloom-dark">
+  Pesan lewat WhatsApp untuk pengiriman di hari yang sama.
+</p>
         </header>
 
         <div className="mt-14 grid gap-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:items-start">
